@@ -1,0 +1,207 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #e9e9e9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.web {
+    width: 95%;
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #cfcfcf;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+}
+
+.logo-efpem,
+.logo-usac {
+    height: 65px;
+    object-fit: contain;
+}
+
+.menu {
+    background: #7b1730;
+    min-height: 42px;
+}
+
+.menu .nav-link {
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 14px !important;
+}
+
+.menu .nav-link:hover {
+    background: #5f1024;
+}
+
+.redes {
+    text-align: right;
+    padding: 10px 15px;
+}
+
+.redes a {
+    font-size: 28px;
+    margin-left: 12px;
+    text-decoration: none;
+}
+
+.bi-facebook {
+    color: #1877f2;
+}
+
+.bi-instagram {
+    color: #d6942b;
+}
+
+.bi-tiktok {
+    color: #000000;
+}
+
+.contenido {
+    padding: 15px;
+}
+
+.titulo-principal {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.noticia {
+    border: 1px solid #d0d0d0;
+    padding: 12px;
+    background: #ffffff;
+    height: 100%;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.encabezado h4 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.encabezado span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.noticia img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border: 1px solid #cccccc;
+}
+
+.btn-noticia {
+    display: block;
+    width: 160px;
+    margin: 14px auto 0;
+    background: #7b1730;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.btn-noticia:hover {
+    background: #5f1024;
+    color: #ffffff;
+}
+
+.footer1 {
+    background: #ffffff;
+    text-align: center;
+    font-size: 12px;
+    padding: 8px;
+    border-top: 1px solid #dddddd;
+    margin-top: 20px;
+}
+
+.footer2 {
+    background: #7b1730;
+    color: #ffffff;
+    text-align: center;
+    font-size: 12px;
+    padding: 8px;
+}
+
+@media(max-width:768px) {
+
+    .web {
+        width: 100%;
+        margin: 0;
+        border: none;
+    }
+
+    .logos {
+        padding: 10px;
+    }
+
+    .logo-efpem,
+    .logo-usac {
+        height: 45px;
+    }
+
+    .menu .navbar-collapse {
+        background: #7b1730;
+        padding: 8px;
+    }
+
+    .redes {
+        text-align: center;
+        padding: 8px;
+    }
+
+    .redes a {
+        font-size: 24px;
+        margin: 0 8px;
+    }
+
+    .contenido {
+        padding: 12px;
+    }
+
+    .titulo-principal {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .encabezado h4 {
+        font-size: 18px;
+    }
+
+    .encabezado span {
+        font-size: 12px;
+    }
+
+    .noticia img {
+        height: 220px;
+    }
+
+    .btn-noticia {
+        width: 130px;
+        font-size: 14px;
+    }
+
+    .footer1,
+    .footer2 {
+        font-size: 10px;
+        padding: 6px;
+    }
+
+}

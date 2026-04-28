@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #e9e9e9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.web {
+    width: 95%;
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #cfcfcf;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+}
+
+.logo-efpem,
+.logo-usac {
+    height: 65px;
+    object-fit: contain;
+}
+
+.menu {
+    background: #7b1730;
+    min-height: 42px;
+}
+
+.menu .nav-link {
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 14px !important;
+}
+
+.menu .nav-link:hover {
+    background: #5f1024;
+}
+
+.redes {
+    text-align: right;
+    padding: 10px 15px;
+}
+
+.redes a {
+    font-size: 28px;
+    margin-left: 12px;
+    text-decoration: none;
+}
+
+.bi-facebook {
+    color: #1877f2;
+}
+
+.bi-instagram {
+    color: #d6942b;
+}
+
+.bi-tiktok {
+    color: #000000;
+}
+
+.contenido {
+    padding: 0 15px 15px;
+}
+
+.marco-slider {
+    border: 1px solid #bcbcbc;
+    overflow: hidden;
+}
+
+.marco-slider img {
+    height: 340px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.caja {
+    border: 1px solid #bcbcbc;
+    padding: 12px;
+    min-height: 280px;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: justify;
+    background: #ffffff;
+}
+
+.caja h6 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.bloque {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.bloque:hover {
+    filter: brightness(0.95);
+    transform: scale(1.01);
+}
+
+.bloque span {
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+.bloque small {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.uno {
+    background: #e7e1db;
+    color: #111111;
+}
+
+.dos {
+    background: #4d4d4d;
+    color: #ffffff;
+}
+
+.tres {
+    background: #811832;
+    color: #ffffff;
+}
+
+.cuatro {
+    background: #d2b38b;
+    color: #ffffff;
+}
+
+.footer1 {
+    background: #ffffff;
+    text-align: center;
+    font-size: 13px;
+    padding: 9px;
+    border-top: 1px solid #dddddd;
+}
+
+.footer2 {
+    background: #7b1730;
+    color: #ffffff;
+    text-align: center;
+    font-size: 12px;
+    padding: 9px;
+}
+
+@media(max-width:768px) {
+
+    .web {
+        width: 100%;
+        margin: 0;
+        border: none;
+    }
+
+    .logos {
+        padding: 10px;
+    }
+
+    .logo-efpem,
+    .logo-usac {
+        height: 45px;
+    }
+
+    .menu .navbar-collapse {
+        background: #7b1730;
+        padding: 8px;
+    }
+
+    .redes {
+        text-align: center;
+        padding: 8px;
+    }
+
+    .redes a {
+        font-size: 24px;
+        margin: 0 8px;
+    }
+
+    .marco-slider img {
+        height: 180px;
+    }
+
+    .caja {
+        min-height: auto;
+        font-size: 13px;
+        line-height: 1.6;
+        padding: 10px;
+    }
+
+    .caja h6 {
+        font-size: 18px;
+    }
+
+    .bloque {
+        min-height: 135px;
+        padding: 10px;
+    }
+
+    .bloque span {
+        font-size: 17px;
+    }
+
+    .bloque small {
+        font-size: 11px;
+    }
+
+    .footer1,
+    .footer2 {
+        font-size: 10px;
+        padding: 6px;
+    }
+
+}
